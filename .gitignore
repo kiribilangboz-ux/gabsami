@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.bat
+client_singbox.json
+config.txt
+*.log

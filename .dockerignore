@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.bat
+.git
+.gitignore
+client.py
+client_singbox.json
+config.txt
+README.md
